@@ -18,9 +18,9 @@ public class Main {
 
         try (Scanner scanner = new Scanner(new File(fileName))){
             int qtdTestes = scanner.nextInt();
-            Hash<Character, Integer> palavra1 = new Hash<>();
 
             for (int j = 0; j < qtdTestes; j++){
+                Hash<Character, Integer> palavra1 = new Hash<>();
                 int qtdLetras = scanner.nextInt();
                 for(int i = 0; i < qtdLetras; i++){
                     char letra = scanner.next().charAt(0);

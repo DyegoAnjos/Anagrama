@@ -1,4 +1,16 @@
-1
+5
 4
-A A A B
-B A A C
+A B B A
+B A A B
+6
+X Y Z Z X Y
+X X Y Y Z Z
+4
+R A T O
+T O R A
+7
+A L E R G I A
+G A L E R I A
+4
+R O M A
+R E M O
